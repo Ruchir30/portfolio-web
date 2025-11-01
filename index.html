@@ -1,269 +1,276 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ruchir G Galagali - Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruchir G Galagali | Data Analyst & Software Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- For icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">Ruchir G Galagali</div>
-            <button class="nav-toggle" id="navToggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#achievements" class="nav-link">Achievements</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+  <nav class="navbar">
+    <div class="nav-brand">RUCHIR.DEV</div>
+    <ul class="nav-menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certs">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 
-    <!-- Hero Section -->
-   <section class="hero">
+  <section class="hero">
     <div class="container hero-content">
-        <h1 class="hero-title">Ruchir G Galagali</h1>
-        <h2 class="hero-subtitle"><span id="typingText"></span>|</h2>
-        <p class="hero-description">
-            Crafting intelligent solutions through code. Specialized in data analytics, AI/ML and data science. Let's build something amazing together.
-        </p>
-        <div class="hero-buttons">
-            <a href="#contact" class="btn btn-primary">Let's Connect</a>
-            <a href="#projects" class="btn btn-secondary">View Projects</a>
-        </div>
+      <h1 class="hero-title">Ruchir G Galagali</h1>
+      <h2 class="hero-subtitle"><span id="typingText"></span>|</h2>
+      <p class="hero-description">
+        Bridging Analytics and Engineering
+        <br/>Crafting intelligent solutions in <span class="highlight">Data Science</span>, <span class="highlight">AI/ML</span>, and <span class="highlight">Full Stack Development</span>.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Let's Connect</a>
+        <a href="#projects" class="btn btn-secondary"><i class="fas fa-folder-open"></i> View Projects</a>
+      </div>
     </div>
-    <!-- SVG Wave (Creative Animated Gradient Curve) -->
-    <svg class="hero-wave" viewBox="0 0 1440 220" width="100%" height="120" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;margin-top:-40px">
-        <path fill="url(#waveGradient)" d="M0,64L120,74.7C240,85,480,107,720,128C960,149,1200,171,1320,176L1440,181V220H1320C1200,220,960,220,720,220C480,220,240,220,120,220H0V64Z"></path>
-        <defs>
-            <linearGradient id="waveGradient" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#7c5cff" />
-                <stop offset="1" stop-color="#3dd5ff" />
-            </linearGradient>
-        </defs>
+
+    <!-- Morphing colourful blobs (SVG morphing) -->
+    <svg class="svg-blob blob-a" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="g1" x1="0" x2="1">
+          <stop offset="0" stop-color="#7c5cff"/>
+          <stop offset="1" stop-color="#3dd5ff"/>
+        </linearGradient>
+        <filter id="blur1"><feGaussianBlur stdDeviation="18" /></filter>
+      </defs>
+      <g filter="url(#blur1)">
+        <path fill="url(#g1)" d="M40,-60C55,-48,72,-36,78,-20C84,-4,80,14,70,28C60,42,46,53,30,62C14,71,-4,78,-22,74C-40,70,-57,54,-62,35C-66,16,-58,-6,-50,-25C-42,-44,-34,-59,-20,-68C-6,-77,13,-80,29,-72C45,-64,25,-72,40,-60Z" transform="translate(100 100)">
+          <animate attributeName="d" dur="10s" repeatCount="indefinite"
+            values="
+              M40,-60C55,-48,72,-36,78,-20C84,-4,80,14,70,28C60,42,46,53,30,62C14,71,-4,78,-22,74C-40,70,-57,54,-62,35C-66,16,-58,-6,-50,-25C-42,-44,-34,-59,-20,-68C-6,-77,13,-80,29,-72C45,-64,25,-72,40,-60Z;
+              M38,-52C54,-44,68,-34,76,-18C84,-2,82,16,68,30C54,44,36,54,18,60C0,66,-20,68,-36,62C-52,56,-64,42,-70,24C-76,6,-76,-14,-66,-30C-56,-46,-40,-58,-22,-68C-4,-78,12,-82,28,-78C44,-74,22,-60,38,-52Z;
+              M40,-60C55,-48,72,-36,78,-20C84,-4,80,14,70,28C60,42,46,53,30,62C14,71,-4,78,-22,74C-40,70,-57,54,-62,35C-66,16,-58,-6,-50,-25C- -42,-44,-34,-59,-20,-68C-6,-77,13,-80,29,-72C45,-64,25,-72,40,-60Z" />
+        </path>
+      </g>
     </svg>
-</section>
 
+    <svg class="svg-blob blob-b" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="g2" x1="0" x2="1">
+          <stop offset="0" stop-color="#ff8a5b"/>
+          <stop offset="1" stop-color="#ffd166"/>
+        </linearGradient>
+        <filter id="blur2"><feGaussianBlur stdDeviation="16" /></filter>
+      </defs>
+      <g filter="url(#blur2)">
+        <path fill="url(#g2)" d="M40,-50C54,-41,67,-31,74,-17C81,-3,83,14,75,28C67,42,50,53,32,60C14,67,-7,70,-25,67C-43,64,-58,55,-64,39C-70,22,-66,0,-58,-15C-50,-30,-38,-41,-24,-51C-10,-61,6,-70,23,-72C40,-74,27,-59,40,-50Z" transform="translate(100 100)">
+          <animate attributeName="d" dur="12s" repeatCount="indefinite"
+            values="
+              M40,-50C54,-41,67,-31,74,-17C81,-3,83,14,75,28C67,42,50,53,32,60C14,67,-7,70,-25,67C-43,64,-58,55,-64,39C-70,22,-66,0,-58,-15C-50,-30,-38,-41,-24,-51C-10,-61,6,-70,23,-72C40,-74,27,-59,40,-50Z;
+              M36,-46C50,-37,62,-28,70,-14C78,0,82,18,74,30C66,42,46,52,28,58C10,64,-12,64,-30,60C-48,56,-62,46,-66,30C-70,14,-63,-6,-54,-20C-45,-34,-33,-44,-18,-53C-3,-62,13,-69,28,-68C43,-67,22,-55,36,-46Z;
+              M40,-50C54,-41,67,-31,74,-17C81,-3,83,14,75,28C67,42,50,53,32,60C14,67,-7,70,-25,67C-43,64,-58,55,-64,39C-70,22,-66,0,-58,-15C-50,-30,-38,-41,-24,-51C-10,-61,6,-70,23,-72C40,-74,27,-59,40,-50Z" />
+        </path>
+      </g>
+    </svg>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <h3 class="about-subtitle">Building intelligent systems that shape tomorrow's technology.</h3>
-            <p class="about-text">Hello! I'm a passionate developer specializing in AI and Machine Learning. Currently pursuing my degree in Electronics and Communication, I'm dedicated to creating innovative solutions that bridge the gap between complex algorithms and user-friendly applications.</p>
-            <p class="about-text">My journey in tech has been driven by curiosity and a desire to solve real-world problems. I enjoy the challenge of turning ideas into reality through code.</p>
-            <div class="education">
-                <h3 class="subsection-title">Education</h3>
-                <div class="education-item">
-                    <h4>Bangalore Institute of Technology - VV Puram, Bangalore</h4>
-                    <p class="degree">Electronics and Communication Engineering</p>
-                    <p class="details">CGPA: 8.5/10<br>December 2022 – Present</p>
-                </div>
-                <div class="education-item">
-                    <h4>RNS Pre University College - Channasandra, Bangalore</h4>
-                    <p class="degree">PCMCs</p>
-                    <p class="details">Percentage: 89%<br>June 2020 – July 2022</p>
-                </div>
-            </div>
+    <!-- Animated SVG wave at hero bottom (morphing + animated gradient) -->
+    <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="waveGrad" x1="0" x2="1">
+          <stop offset="0" stop-color="#7c5cff" stop-opacity="0.18">
+            <animate attributeName="stop-opacity" dur="6s" values="0.18;0.06;0.18" repeatCount="indefinite" />
+          </stop>
+          <stop offset="1" stop-color="#3dd5ff" stop-opacity="0.12">
+            <animate attributeName="stop-opacity" dur="8s" values="0.12;0.04;0.12" repeatCount="indefinite" />
+          </stop>
+        </linearGradient>
+      </defs>
+
+      <path class="wave" fill="url(#waveGrad)" d="M0,40 C360,120 720,0 1440,60 L1440,120 L0,120 Z">
+        <animate attributeName="d" dur="9s" repeatCount="indefinite"
+          values="
+            M0,40 C360,120 720,0 1440,60 L1440,120 L0,120 Z;
+            M0,60 C360,20 720,120 1440,40 L1440,120 L0,120 Z;
+            M0,50 C360,80 720,30 1440,55 L1440,120 L0,120 Z;
+            M0,40 C360,120 720,0 1440,60 L1440,120 L0,120 Z" />
+      </path>
+    </svg>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Hi! I'm Ruchir, an Electronics & Communication Engineering student passionate about AI and Machine Learning, with a tech-driven problem-solving mindset. I am a passionate and innovative engineer with a strong background in electronics and communication, specializing
+in software development and embedded systems. My interest in problem-solving and technology has led me to work
+on impactful projects</p>
+      <a href="c:\Users\gurur\Downloads\RuchirGalagali_CV_Oct2025.pdf" class="btn btn-primary" download>
+        <i class="fas fa-cloud-download-alt"></i> Download Resume
+      </a>
+      <div class="education">
+        <ul>
+        <h2>Education</h2>
+        </ul>
+        <ul>
+          <li>
+            <section>
+            <strong>Bangalore Institute of Technology</strong> <br/>
+            BE in Electronics & Communication,<br/>
+            CGPA: 8.5/10 (Dec 2022 – Present)
+            </section>
+          </li>
+          <li>
+            <section
+            <strong>RNS Pre University College</strong><br/>
+            PCMCs, Percentage: 89% (2020–2022)
+            </section>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skill-set">
+        <div>
+          <h3><i class="fas fa-code"></i> Programming</h3>
+
+          <section>Python</section> <section>C++</section> <section>C</section> <section>JavaScript</section> <section>Verilog</section> <section>MATLAB</section>
         </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-category">
-                <h3>PROGRAMMING LANGUAGES</h3>
-                <div class="skills-tags">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">C++</span>
-                    <span class="skill-tag">C</span>
-                    <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">Verilog</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3>WEB DEVELOPMENT</h3>
-                <div class="skills-tags">
-                    <span class="skill-tag">React</span>
-                    <span class="skill-tag">HTML5</span>
-                    <span class="skill-tag">CSS3</span>
-                    <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">XML API</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3>MACHINE LEARNING</h3>
-                <div class="skills-tags">
-                    <span class="skill-tag">Pandas</span>
-                    <span class="skill-tag">Scikit-learn</span>
-                    <span class="skill-tag">Numpy</span>
-                    <span class="skill-tag">Linear Regression</span>
-                    <span class="skill-tag">Logistic Regression</span>
-                    <span class="skill-tag">Seaborn</span>
-                    <span class="skill-tag">Decision Tree</span>
-                    <span class="skill-tag">Random Forest</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3>DATA SCIENCE / DATA ANALYTICS</h3>
-                <div class="skills-tags">
-                    <span class="skill-tag">MS Excel</span>
-                    <span class="skill-tag">Tableau</span>
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">Power BI</span>
-                    <span class="skill-tag">Jupyter Notebook</span>
-                    
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3>DATABASE</h3>
-                <div class="skills-tags">
-                    <span class="skill-tag">MySQL</span>
-                    <span class="skill-tag">MongoDB</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3>DEVELOPMENT TOOLS</h3>
-                <div class="skills-tags">
-                    <span class="skill-tag">Jupyter</span>
-                    <span class="skill-tag">VS Code</span>
-                    <span class="skill-tag">Canva</span>
-                    <span class="skill-tag">Github</span>
-                    <span class="skill-tag">MS Word</span>
-                </div>
-            </div>
+        <div>
+          <h3><i class="fas fa-desktop"></i> Web</h3>
+          <section>React</section> <section>HTML5</section> <section>CSS3</section> <section>JavaScript</section>
         </div>
-    </section>
+        <div>
+          <h3><i class="fas fa-brain"></i> Machine Learning</h3>
+          <section>Numpy</section> <section>scikit-learn</section> <section>Pandas</section> <section>Logistic Regression</section> <section>Linear Regression</section> <section>Decision Tree</section> <section>Random Forest</section>
+        </div>
+        <div>
+          <h3><i class="fas fa-database"></i> Data Analytics</h3>
+          <section>MS Excel</section> <section>Tableau</section> <section>Power BI</section>
+        </div>
+        <div>
+          <h3><i class="fas fa-database"></i> Database</h3>
+          <section>MySQL</section> <section>MongoDB</section>
+        </div>
+        <div>
+          <h3><i class="fas fa-tools"></i> Dev Tools</h3>
+          <section>Jupyter</section> <section>VS Code</section> <section>Github</section>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="project-card">
-                <h3>UNDERWATER ROV</h3>
-                <p class="project-period">April 2025 - Present</p>
-                <p class="project-description"> The Remotely Operated Vehicle Monitors and analyse the Underwater conditions using various sensors and microcontrollers.</p>
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="project-card">
+        <h3><i class="fas fa-robot"></i> Underwater ROV</h3>
+        <p class="project-period">April 2025 - Present</p>
+                <p class="project-description"> The Remotely Operated Vehicle monitors and analyses the underwater conditions using various sensors and microcontrollers.</p>
                 <ul class="project-achievements">
-                    <li>▹ Led a team of 4 developers</li>
-                    <li>▹ Implemented ESP32 for controllers</li>
-                    <li>▹ Integrated visual explainability</li>
+                    <li> Led a team of 4 developers</li>
+                    <li> Implemented ESP32 for controllers</li>
+                    <li> integrating visual explainability</li>
                 </ul>
             </div>
             <div class="project-card">
-                <h3>Smart Glasses for Blinds</h3>
-                <p class="project-period">March 2025 - May 2025</p>
+        
+      </div>
+      <div class="project-card">
+        <h3><i class="fas fa-glasses"></i> Smart Glasses for Blinds</h3>
+         <p class="project-period">March 2025 - May 2025</p>
                 <p class="project-description">Designed an assistive device integrating ultrasonic sensors, a voice assistant, GPS navigation, and Bluetooth with an acheived range upto 15 meters.</p>
                 <ul class="project-achievements">
-                    <li>▹ 4-person development team</li>
-                    <li>▹ Integrated GPS & Aurdino</li>
-                    <li>▹ Automated result processing</li>
+                    <li> 4-person development team</li>
+                    <li> Integrated GPS & Aurdino</li>
+                    <li> Automated result processing</li>
                 </ul>
             </div>
-            <div class="project-card">
-                <h3>Online Quiz Application</h3>
-                <p class="project-period">Nov 2023 - Dec 2023</p>
+      </div>
+      <div class="project-card">
+        <h3><i class="fas fa-question-circle"></i> Online Quiz App</h3>
+        <p class="project-period">Nov 2023 - Dec 2023</p>
                 <p class="project-description">Developed an interactive online quiz application that allows users to participate in quizzes with various question formats, 
 including multiple choice questions.</p>
                 <ul class="project-achievements">
-                    <li>▹ Integrated features such as Performance Analysis</li>
-                    <li>▹ Implemented Real-time scoring </li>
-                    <li>▹  Optimized for educational and corporate settings</li>
+                    <li> Integrated features such as Performance Analysis</li>
+                    <li> Implemented Real-time scoring </li>
+                    <li> Optimized for educational and corporate settings</li>
                 </ul>
             </div>
-            <div class="project-card">
+      </div>
+      <div class="project-card">
+        <h3><i class="fas fa-user-circle"></i> Portfolio Builder</h3>
+         <div class="project-card">
                 <h3>Portfolio Builder</h3>
                 <p class="project-period">Jan 2024 - Jan 2024</p>
                 <p class="project-description">Created a personal portfolio website to showcase my skills, experience, and projects professional format.</p>
                 <ul class="project-achievements">
-                    <li>▹ responsive design allows easy viewing on any device.</li>
-                    <li>▹ Built a responsive portfolio website with a project showcase.</li>
-                    <li>▹ Includes Contact Form</li>
+                    <li> responsive design allows easy viewing on any device.</li>
+                    <li> Built a responsive portfolio website with a project showcase.</li>
+                    <li> Includes Contact Form</li>
                 </ul>
             </div>
-        </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Achievements Section -->
-    <section id="achievements" class="achievements">
-        <div class="container">
-            <div class="achievement-card highlight">
-                
-            </div>
-            <h2 class="section-title" style="margin-top: 3rem;">Certifications</h2>
-            <div class="certificates-grid">
-                <div class="certificate-card">
-                    <h4>JNCIA -Automation and DevOps Associate</h4>
-                    <p class="issuer">Juniper Networks</p>
-                    <p class="date">July, 2025</p>
-                </div>
-                <div class="certificate-card">
-                    <h4>Generative AI 2025 Professional </h4>
-                    <p class="issuer">Oracle University</p>
-                    <p class="date">October 13, 2025</p>
-                </div>
-                
-                <div class="certificate-card">
-                    <h4>Introduction to AI</h4>
-                    <p class="issuer">Simplilearn</p>
-                    <p class="date">October, 2022</p>
-                </div>
-                <div class="certificate-card">
-                    <h4>Introduction to Python Programming</h4>
-                    <p class="issuer">GeeksforGeeks</p>
-                    <p class="date">September, 2025</p>
-                </div>
-            </div>
+  <section id="certs" class="certs">
+    <div class="container">
+      <h2>Certifications</h2>
+      <div class="cert-list">
+        <div class="cert-card">
+          <strong>JNCIA - Automation & DevOps Associate</strong><br/>
+          Juniper Networks · July 2025
         </div>
-    </section>
+        <div class="cert-card">
+          <strong>Generative AI 2025 Professional</strong><br/>
+          Oracle University · Oct 2025
+        </div>
+        <div class="cert-card">
+          <strong>Intro to AI</strong><br/>
+          Simplilearn · October 2022
+        </div>
+        <div class="cert-card">
+          <strong>Intro to Python Programming</strong><br/>
+          GeeksforGeeks · September 2025
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-subtitle">Let's collaborate on something amazing</p>
-            <div class="contact-content">
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" name="message" placeholder="Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
-                <div class="contact-info">
-                    <h3>Socials</h3>
-                    <p class="contact-detail">📞 +91 9108925704</p>
-                    <p class="contact-detail">✉️ ruchirgalagali@gmail.com</p>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/ruchir-galagali-40b21325a/" target="_blank">LinkedIn</a>
-                        <a href="https://github.com/Ruchir30" target="_blank">GitHub</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <form class="contact-form" id="contactForm">
+        <input type="text" id="name" name="name" placeholder="Name" required>
+        <input type="email" id="email" name="email" placeholder="Email" required>
+        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+        <textarea id="message" name="message" placeholder="Message" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <div class="social-links">
+            <h1> Social Contacts</h1>
+                    <a href="tel:+919108925704" target="_blank"><i class="fas fa-phone"></i></a>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 Ruchir G Galagali. All rights reserved.</p>
+          <a href="https://www.linkedin.com/in/ruchir-galagali-40b21325a/" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/Ruchir30" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:ruchirgalagali@gmail.com" target="_blank"><i class="fab fa-message"></i></a>
+          <a href="https://x.com/Ruchir_30" target="_blank"><i class="fab fa-twitter"></i></a>
         </div>
-    </footer>
-    <script src="script.js"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Ruchir G Galagali. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
